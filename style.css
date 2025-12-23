@@ -1,0 +1,70 @@
+body{background-image:linear-gradient(rgba(191, 47, 144) ,rgba(93, 17, 137) ,rgba(53, 16, 123),rgba(23, 18, 77));
+ background-size: cover;
+background-repeat: no-repeat;}
+h1{color: white;
+padding:150px;
+display: inline;
+margin-top: -30px;}
+img{ height: 620px;
+bord: 10px;
+margin-top: -220px;}
+button{border-radius:10px;
+background-color: white;
+color:rgb(141, 52, 179); 
+font-weight: bolder;
+margin: 12px;
+border: 0px;}
+#maintext1{font-weight: bold;
+ font-family: Arial, Helvetica, sans-serif;
+font-weight: bolder;
+font-size: 70px;
+color: white;
+letter-spacing: -1px;
+margin-top: 50px;
+margin-bottom: 50px;
+margin-left: 1280px;}
+#maintext2{color: white;
+font-size: 70px;
+font-family: "Jura", sans-serif;
+font-weight:lighter;
+margin-left: 1100px;
+margin-top:-58px;}
+hr{ width: 242px;
+margin-right: 74px;
+margin-top: -30px;}
+#button2{background-color:rgba(114, 20, 146);
+color: white;
+border-radius: 4px;
+height: 50px;
+width: 170px;
+font-family:"jura";
+border: 0px;
+margin-left: 1250px;
+margin-top:-250px;
+margin-bottom: -500px;}
+#a{ margin: 20px;
+color: white;
+font-weight: 10px;
+font-family:Arial, Helvetica, sans-serif;}
+#b{margin: 20px;
+color: white;
+font-weight: 10px;
+font-family: Arial, Helvetica, sans-serif;
+}
+#c{margin: 20px;
+color: white;
+font-weight: 10px;
+font-family: Arial, Helvetica, sans-serif;
+}
+#d{margin: 20px;
+color: white;
+font-weight: 10px;
+font-family: Arial, Helvetica, sans-serif;}
+p{ color: white;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+font-weight:lighte;
+text-align: right;
+margin: 50px;
+margin-right: 54px;}
+#secondp{text-align:center;}
+
